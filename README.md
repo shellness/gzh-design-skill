@@ -1,5 +1,9 @@
 > 🏠 **主仓库托管于 [github.com/isjiamu/gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) ｜ 镜像同步：AtomGit**：[atomgit.com/zuiyn/gzh-design-skill](https://atomgit.com/zuiyn/gzh-design-skill)
 
+> 🍴 **本仓库是上游的 Fork**，由 [@shellness](https://github.com/shellness) 维护。原项目版权与联名署名「甲木 × 摸鱼小李」完整保留，本 Fork 继续以 **AGPL-3.0** 开源。
+>
+> **本 Fork 的改动**：新增第 7 套主题「蓝白通报」（`theme-blue-bulletin`，从一份教育系统会议通讯报道提炼），含 45 个组件的标准主题库与 62 个区块的全量预览页；同步更新 `references/theme-index.md` 与 README 主题清单（6 → 7 套）。风格说明见 `references/theme-blue-bulletin.md`。
+
 > 🤝 **本项目由 甲木 × [「摸鱼小李」](https://mp.weixin.qq.com/s/EMahAzgfAbRQrYukWE7_IQ) 联名共建** —— 排版组件、主题设计与质量标准凝聚了两人的公众号实践与共同打磨，特别感谢小李。
 
 <div align="center">
@@ -8,11 +12,11 @@
 
 **把 Markdown 一键排成可直接粘贴进微信公众号编辑器的精致 HTML**
 
-6 套精选主题 + 主题生成器 · 代码块/图片/GIF · 自动章节编号与关键词标记 · 双关卡质量校验
+7 套精选主题 + 主题生成器 · 代码块/图片/GIF · 自动章节编号与关键词标记 · 双关卡质量校验
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blue)](https://claude.ai/code)
-[![Themes](https://img.shields.io/badge/themes-6%20+%20generator-059669)](references/theme-index.md)
+[![Themes](https://img.shields.io/badge/themes-7%20+%20generator-059669)](references/theme-index.md)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Agents](https://img.shields.io/badge/Claude%20Code%20·%20Codex%20·%20Cursor-supported-8b5cf6.svg)](#-快速开始)
 
@@ -26,7 +30,7 @@
 
 ## ✨ 核心特性
 
-- **6 套精选主题**：摸鱼绿（默认）· 红白 · 石墨极简 · 留白禅意 · 摸鱼票据 · 橄榄手记 —— 每套都是自成体系的厚组件库（设计变量 + 数十个精细组件 + 视觉层级表 + 文章类型配方表）。
+- **7 套精选主题**：摸鱼绿（默认）· 红白 · 石墨极简 · 留白禅意 · 摸鱼票据 · 橄榄手记 · 蓝白通报 —— 每套都是自成体系的厚组件库（设计变量 + 数十个精细组件 + 视觉层级表 + 文章类型配方表）。
 - **主题生成器**：不满足现成主题？用一句话描述或一张参考图，生成一套全新组件库并保存本地复用（见 `references/theme-generator.md`）。
 - **内容全兼容**：代码块（深/浅色，等宽不折行）、图片、GIF（带动图角标）、行内代码、引用、列表、产品徽章。
 - **智能排版**：章节自动编号（末章 ∞ / ///）、每段主动标 1–3 个关键词下划线、从正文提炼引言卡与目录、作者签名去重合并。
@@ -37,7 +41,7 @@
 
 ## 👀 效果预览
 
-6 套主题各排同一篇长文（真实长图，含配图、引言卡、编号章节、金句、名词旁注等完整组件）：
+上游 6 套内置主题各排同一篇长文（真实长图，含配图、引言卡、编号章节、金句、名词旁注等完整组件）：
 
 <table>
 <tr>
@@ -77,7 +81,7 @@
 | Word / PDF 稿转公众号 | 先自动格式归一化 → 再按题材选主题 |
 | 想要现成之外的风格 | 主题生成器：一句话或参考图现造一套 |
 
-## 🎨 6 套精选主题
+## 🎨 7 套精选主题
 
 覆盖绝大多数公众号题材，每套都打磨到「拿来即用」：
 
@@ -89,6 +93,7 @@
 | **留白禅意风** | 禅意、极简生活、深度随笔（呼吸感最强） |
 | **摸鱼票据风** | 工具对比、创意评测（票据视觉隐喻） |
 | **橄榄手记** | 内刊手记、深度评测、案例复盘（编辑部内刊质感） |
+| **蓝白通报**（本 Fork 新增） | 会议报道、教育教研、单位通讯、活动纪要（白框套蓝条、公文式首行缩进正文、右对齐落款） |
 
 > 主色、下划线色值等**完整速查表见文末 [附录](#-完整主题速查表)**；不够用就让 AI [生成新主题](#-faq)。
 
@@ -269,6 +274,7 @@ A：跑 `scripts/validate_gzh_html.py`，报 ERROR 就回到装配步骤修；�
 | ![](https://placehold.co/12/4A5D52/4A5D52.png) `#4A5D52` | 留白禅意风 | 禅意、极简生活、深度随笔 |
 | ![](https://placehold.co/12/059669/059669.png) `#059669` | 摸鱼票据风 | 工具对比、创意评测（票据视觉隐喻） |
 | ![](https://placehold.co/12/1e1f23/1e1f23.png) `#1e1f23` | 橄榄手记 | 内刊手记、深度评测、案例复盘 |
+| ![](https://placehold.co/12/4A8DF6/4A8DF6.png) `#4A8DF6` | 蓝白通报（本 Fork 新增） | 会议报道、教育教研、单位通讯、活动纪要 |
 
 > 每套主题的英文标识、组件库文件、下划线 CSS 见 [`references/theme-index.md`](references/theme-index.md)。
 > 需要别的风格？让 AI 用 [主题生成器](#-faq) 现生成一套。
